@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 90" role="img" aria-labelledby="title">
+  <title id="title">Little Lemon</title>
+  <g transform="translate(8 9)">
+    <path d="M10 43C10 20 28 4 56 5c3 25-11 45-34 47-5 0-9-3-12-9Z" fill="#f4ce14"/>
+    <path d="M8 68C22 48 38 32 62 17" fill="none" stroke="#495e57" stroke-width="5" stroke-linecap="round"/>
+    <path d="M37 12c7-7 16-8 25-6" fill="none" stroke="#495e57" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <text x="82" y="48" font-family="Georgia,serif" font-size="38" font-weight="700" fill="#495e57">Little Lemon</text>
+  <text x="84" y="70" font-family="Arial,sans-serif" font-size="11" letter-spacing="3" fill="#495e57">MEDITERRANEAN KITCHEN</text>
+</svg>
